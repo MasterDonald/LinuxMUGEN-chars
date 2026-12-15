@@ -4,7 +4,7 @@ This is the main download page for all of my MUGEN characters / experiments deve
 
 ## What to expect
 Mostly experiments which focus on *cheapiness* and pushing the engine's limits in various ways.
-Unless specified, these are targeted to the latest official release by Elecbyte.
+**Unless specified, these are targeted to the latest official release by Elecbyte.**
 And, of course, due to the scope, AI has been used in order to implement my ideas without much error.
 
 ## Information about directory structure
