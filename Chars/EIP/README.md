@@ -2,7 +2,7 @@
 ## Overview
 This is my very first secretary tier character, since LINUXMUGEN's code regions are a bit annoying this
 char will serve as a little starting point on how external manipulation via hooking can be used for some basic
-stuff. This character has been inspired by ydccy's Akane Inuwaka Secretary.
+stuff. This character has been inspired by ydccdy's Akane Inuwaka Secretary.
 
 ## Effects
 EIP patches the engine for the following two effects:
