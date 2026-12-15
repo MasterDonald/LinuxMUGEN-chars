@@ -1,7 +1,7 @@
 # Rias Gremory Secretary - "EIP"
 ## Overview
 This is my very first secretary tier character, since LINUXMUGEN's code regions are a bit annoying this
-char will serve as a little point on how external manipulation via hooking can be used for some basic
+char will serve as a little starting point on how external manipulation via hooking can be used for some basic
 stuff. This character has been inspired by ydccy's Akane Inuwaka Secretary.
 
 ## Effects
