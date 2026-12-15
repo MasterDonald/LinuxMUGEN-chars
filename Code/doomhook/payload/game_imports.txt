@@ -1,0 +1,108 @@
+# game_imports.txt -- every symbol the payload takes from the MUGEN executable.
+#
+# The payload has no libraries of its own: what it does not define resolves
+# to the function or variable of that name inside the game (see
+# payload/payload.ld and tools/gen_syms.sh). tools/check_imports.sh stops the
+# build if the payload uses a game symbol that is not listed here, so that
+# nothing binds to the game by accident.
+#
+# Each entry has been checked to mean what the payload expects:
+#   - engine functions and variables: payload/mugen_api.h;
+#   - Allegro 3.9.37: same prototypes as in that version's allegro.h;
+#   - GNU C library 2.2.4: same ABI as the current headers the payload is
+#     compiled with (or adapted in payload/libc_shim.c).
+#
+# One name per line; text after it is a comment.
+#
+# Part of mugendoom. Copyright (C) 2026 the mugendoom authors.
+# License: GNU GPL version 2 or (at your option) any later version; see COPYING.
+
+# --- MUGEN engine (Elecbyte) ---
+g                       # global block: back buffer, skip-draw flag
+SpriteArrayAccess       # back buffer sprite -> Allegro BITMAP
+DrawToScreen            # present the back buffer (DoubleRes, page flip)
+W_Cls                   # clear the drawing buffer (return to MUGEN)
+PlayCutscene            # intro storyboard (the hooked call, -m)
+EB_GUIDeInit            # shutdown, as _mangled_main ends
+GameDeInit
+mugen_exit              # the game's exit() (gen_syms.sh alias)
+
+# --- Allegro 3.9.37 ---
+keyboard_lowlevel_callback
+clear_keybuf
+makecol_depth
+digi_driver
+midi_driver
+_digi_volume
+_midi_volume
+set_volume
+create_sample
+destroy_sample
+allocate_voice
+deallocate_voice
+reallocate_voice
+voice_start
+voice_stop
+voice_get_position
+voice_set_volume
+voice_set_pan
+voice_set_frequency
+play_midi
+stop_midi
+midi_pause
+midi_resume
+midi_pos
+destroy_midi
+
+# --- glibc 2.2.4 (static in the game) ---
+malloc
+calloc
+realloc
+free
+strdup
+memset
+memmove
+strlen
+strchr
+strrchr
+strstr
+strcmp
+strncmp
+strcasecmp
+strncasecmp
+strncpy
+strtol
+strtod
+__ctype_b               # via libc_shim.c __ctype_*_loc()
+__ctype_toupper
+__ctype_tolower
+__errno_location
+stdout
+stderr
+fopen
+fclose
+fread
+fwrite
+fseek
+ftell
+fflush
+fputs
+putc
+fprintf
+vfprintf
+snprintf
+vsnprintf
+vsscanf
+vfscanf                 # default.cfg (libc_shim.c __isoc99_fscanf)
+feof
+remove
+mkdir
+getcwd
+chdir
+usleep
+
+# --- payload/dsp_emu.c (emulated /dev/dsp for Allegro's OSS driver) ---
+open
+ioctl
+dup
+write
