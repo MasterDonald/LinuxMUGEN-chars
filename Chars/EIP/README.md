@@ -16,3 +16,23 @@ As a little quirk the latter only runs when EIP is selected so it doesn't give t
 - Drag `eiphook` within the dir that has the `mugen` ELF file.
 - Add EIP as any other normal character
 - Run `eiphook`
+
+## Additional parameters
+
+    eiphook [options] [--] [MUGEN arguments]
+
+Everything after the options (or after `--`) is passed to MUGEN unchanged,
+for example `p1 p2 -s stage` for a quick match.
+
+| Option | Default | Meaning |
+|---|---|---|
+| `-g DIR` | current directory | game directory; MUGEN must run from it |
+| `-b FILE` | `mugen` | the executable, relative to the game directory |
+| `-e NAME` | `EIP` | EIP's folder under `chars/` |
+| `-d FILE` | `EIP.def` | EIP's `.def` file; a character is EIP when both its folder and its `.def` match (ignoring case) |
+| `-s FILE` | `1.def` | stand-in `.def`, loaded from EIP's folder |
+| `-v` | | report what eiphook does |
+| `-h` | | help |
+
+Before starting the game, eiphook warns when `chars/<NAME>/<FILE>` for
+`-d` or `-s` does not exist.
