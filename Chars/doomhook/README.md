@@ -1,7 +1,7 @@
 # Doomhook
 ## Overview
 Doomhook is quite the noticeable expansion on the secretary tier. While EIP just did simple modifications, this project makes
-use of the engine's underlying logic to make DOOM II runnable (Allegro is awfully useful for these kinds of stuff lol).
+use of the engine's underlying logic to make DOOM II runnable (Allegro is awfully useful for this kind of stuff lol).
 
 ## Effects
 Given the complexity of the character, I highly recommend you check out the full readme on `Code/`. But in very simple and
