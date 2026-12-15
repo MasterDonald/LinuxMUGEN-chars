@@ -1,4 +1,4 @@
-# Rias Gremory Secretary - "EIP" by MasterDonald (MD)
+# Rias Gremory Secretary - "EIP"
 ## Overview
 This is my very first secretary tier character, since LINUXMUGEN's code regions are a bit annoying this
 char will serve as a little point on how external manipulation via hooking can be used for some basic
