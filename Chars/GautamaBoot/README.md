@@ -14,4 +14,5 @@ Finer details on the payload's origin can be found inside `Code/` directory.
 
 ## Plug n play
 - Drag `GautamaBoot` within the `char/` dir.
+- Write `GautamaBoot` under `[Characters]` within `data/select.def`.
 - Select the character in the select screen.
