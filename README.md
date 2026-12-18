@@ -1,6 +1,6 @@
 # Welcome!
 This is the main download page for all of my MUGEN characters / experiments developed for LinuxMUGEN!
-**Everything is open source and you can build the ELF programs by yourself.**
+**Everything is open source and you can build the ELF programs / payloads by yourself.**
 
 ## What to expect
 Mostly experiments which focus on *cheapiness* and pushing the engine's limits in various ways.
