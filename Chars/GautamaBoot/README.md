@@ -2,6 +2,7 @@
 
 ## WARNING
 This character is a primitive Proof of Concept. Expect random crashes, stalled threads and/or crashes!!
+**It's also only stable in WATCH mode**
 
 ## Overview
 This is the first LINMUGEN SuperNull, which utilizes StateDef Oveflow to start a match via `ParseCmdLine` with a dummy file
