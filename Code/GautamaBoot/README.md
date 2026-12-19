@@ -57,7 +57,7 @@ the array.
   by the gadget, and then `jmp esp` lands on 112.
 - The header is `[` + image + `]`, and must end in `]`.
 
-**Stage 1** (current, `gautboot/stub.asm`):
+**Stage 1** (current, `GautamaBoot/MultiLine/stub.asm`):
 
     lea esi,[esp+0x70] ; mov esi,[esi+0x70]   esi = tp (group+336 for ReadFileTP)
     mov ebx,[esi+0x20] ; mov eax,[esi+0x24]   line array, count
