@@ -10,8 +10,8 @@ And, of course, due to the scope, AI has been used in order to implement my idea
 ## Information about directory structure
 There are two main folders to be navigated:
 
-- Chars/ -> Contains folders of each char with their respective *plug-n-play* .7z copy and a more "MUGEN-focused" readme.
-- Code/ -> Contains folders of each char with their own source code, for developers and curious minds.
+- `Chars/` -> Contains folders of each char with their respective *plug-n-play* .7z copy and a more "MUGEN-focused" readme.
+- `Code/` -> Contains folders of each char with their own source code, for developers and curious minds.
 
 ## Rules
 My characters are subjected to the license of this repository, meaning you can redistribute, modify and just
